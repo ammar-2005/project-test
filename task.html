@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    ul{
+        list-style: none;
+    }
+    a{
+        text-decoration: none;
+    }
+      body{
+          margin: 0;
+          background-image:url(images/rm222batch3-mind-12.jpg);
+          background-repeat: no-repeat;
+          background-size: cover;
+              height: 100vh;
+              width: 100%;
+               display: flex;
+              justify-content: center;
+              align-items: center;
+      }
+      .container{
+       width: 80%;
+         height: 80%;
+        background:rgba(0, 0, 0, 0.1);
+        border-radius:  20px;
+         border: 3px solid rgb(218, 218, 218);
+         background: url(../images/close-up-company-team-working.jpg);
+         background-repeat: no-repeat;
+         background-size: cover;
+     }  
+     nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 80%;
+        margin: auto;
+        padding: 20px 0 ;
+        background-color:transparent;
+     }  
+     nav .logo-1{
+        color: hsl(0, 37%, 96%);
+        font-size: 35px;
+        text-transform: capitalize;
+        font-weight: 700;
+
+     }
+     nav ul li{
+        display: inline-block;
+        margin: 0 19px;
+       
+     }
+      nav ul li a{
+    color: #fff;
+    font-size:25px;
+    font-weight: 500;
+ }
+ nav ul li a:hover{
+    text-decoration: underline;
+    color: aqua ;
+ }
+ nav button{
+  background-color: aqua;
+  color: rgb(123, 122, 122);
+  border: none;
+  outline: none;
+  width: 77px;
+   height: 20px;
+   font-size: 25%;
+   font-weight: 900;
+font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+ }
+ .contan{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap: 5px;
+    margin: 25px;
+
+    align-items: center;
+ }
+ .contan .text {
+   font-size: 25px;
+   font-weight: 500;
+
+ }
+  .contan .btn{
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 10px;
+    gap: 3px;
+    margin-top: 10px;
+    font-weight: 400;
+    font-size: 20px;
+  }
+     .contan .form-1{
+        background: transparent;
+        padding: 20px;
+     }
+        .contan .form-1 h3{
+            text-align: center;
+            font-size: 30px;
+            font-weight: 600;
+
+        }
+   .contan .form-1 input{
+    display: block;
+    width: 100%;
+    background: transparent;
+    border: 1px solid rgb(216, 214, 214);
+    padding: 15px;
+    margin: 15px;
+    color: gray;
+   }
+ .btn-2{
+      width: 100%;
+      height: 50px;
+      background-color: aqua;
+      border: none;
+      margin-left: 20px;
+      color: #fff;
+    }
+
+  
+
+</style>
+<body>
+  <div class="container">
+    <nav>
+         <a href="#"  class="logo-1">Lading</a> 
+        
+          <ul>
+            <li><a href="#"> Home</a></li>
+            <li><a href="#"> Whe choose us</a></li>
+            <li><a href="#"> Overiwe</a></li>
+            <li><a href="#"> pricing</a></li>
+            <li><a href="#">faq`s</a></li>
+            <li><a href="#"> contact</a></li>
+            </ul>
+            
+            <button type="reset">login </button>
+        
+       
+             </nav>
+
+
+              <div class="contan">
+                       <div class="text">
+                       <h2>Modern Solution - <br> Professional Landimg Page</h2>
+                       <button class="btn">Read More</button> <button class="btn">Watch Video <i class="fa-solid fa-play"></i></button>
+                        </div>
+                           <div class="form-1">
+                              <form action="">
+                              <h3><i class="fa-solid fa-laptop"></i>  Register Now</h3>
+                              <input type="text" id="name" name="name" placeholder="Name">
+                              <input type="email" id="email " name="email" placeholder="Email" >
+                                <input type="text"  id="phone number" name="phone number" placeholder="phone number" >
+                                 <input type="password" id="pass" name="pass" placeholder="Password" >
+                                 <button type="reset" class="btn-2">Register Account</button>
+
+                               </form>
+            
+                            </div>
+
+
+                  </div>
+
+
+    </div>
+
+
+
+
+
+
+    
+</body>
+</html>

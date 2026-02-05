@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech book club</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+        .container{
+            max-width: 1200px;
+            margin: auto;
+            width: 80%;
+        }
+        h1,h2,h3{
+            font-family: "Montserrat", sans-serif;
+        }
+        a{
+            text-decoration: none;
+        }
+        ul{
+            list-style: none;
+        }
+        body{
+            font-family: "Roboto Condensed", sans-serif;
+            background-color: #ffff;
+        }
+        span{
+            color: rgb(245, 204, 130);
+        }
+        header{
+            color: #fff;
+        }
+       #head {
+             width: 70%;
+  
+          }
+        
+         #head .container a {
+            color: black;
+            font-size: 40px;
+            font-weight: 400;
+       
+        }
+          /* section1 */
+        #hero-main ,#sec-2 ,#sec-3 ,#sec-4,#sec-5,#sec-6{
+            padding: 6rem 0;
+         
+        }
+        #hero{
+            width: 100%;
+            background:linear-gradient( #efeef2,#fff ,#94dbf5);
+            height: 100vh;
+            
+        }
+
+          #hero .row{
+           display: flex;
+           justify-content: space-between;
+           gap: 4px;
+           align-items: center;
+        
+          
+        }
+            #hero  .row .text{
+         text-align: left;
+
+        }
+             #hero  .row .text h1{
+            font-size: 40px;
+            font-weight: 300;
+            color: black;
+            margin-bottom: 5px;
+       
+        }
+           #hero   .row .text p{
+         font-weight: 100;
+         font-size: 20px;
+         text-align: justify;
+         margin-bottom: 50px;
+        
+        }
+            #hero  .row .text a{
+            color: black;
+            border: 1px solid rgb(56, 55, 55);
+            border-radius: 7px;
+            font-size: 20px;
+            padding: 20px;
+            width: 150px;
+           
+        }
+           #hero   .row img{
+            text-align: center;
+            margin: 50px;
+            height: 550px;
+            width: 450px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        /* section2 */
+        #sec-2 .row{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2px;
+            margin: auto;
+
+          
+        }
+            #sec-2 .row img{
+           text-align: center;
+            margin: 50px;
+            height: 550px;
+            width: 500px;
+            object-fit: cover;
+            border-radius: 7px;
+            }
+              #sec-2 .row  .list h2{
+                padding: 20px;
+                font-size: 50px;
+                font-weight: 500;
+                
+              }
+               #sec-2 .row  .list ul li{
+                padding: auto;
+                text-transform: capitalize;
+                /* text-align: justify; */
+                line-height: 1;
+                margin: 20px;
+                font-size: 35px; 
+               }
+                #sec-2 .row  .list ul li i{
+                    margin: 5px;
+                }
+                /* section 3 */
+                #sec-3 .row{
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                         gap: 3px;
+                       margin: auto;
+                }
+                   #sec-3 .row .text h2{
+                       padding: 20px;
+                       font-size: 50px;
+                       font-weight: 500;
+                   }
+                       #sec-3 .row .text p{
+                          padding: 20px;
+                         font-size: 30px;
+                          font-weight: 200;
+                          line-height: 1;
+                          color: rgb(112, 112, 112);
+
+                       }
+                         #sec-3 .row img{
+                             text-align: center;
+                          margin: 50px;
+                            height: 550px;
+                         width: 500px;
+                         object-fit: cover;
+                       border-radius: 5px;
+                         }
+                         /* section4 */
+                         #sec-4   .container{
+                           max-width: 1200px;
+                           margin: auto;
+                           width: 80%;
+
+                             background:linear-gradient( #efeef2,#fff ,#a8d6f7,#94dbf5);
+                             }
+                                #sec-4  {
+                                padding: 40px;
+                                text-align: center;
+
+                               }
+                                 #sec-4  h2{
+                                    font-size: 30px;
+                                    margin-bottom: 35px;
+                                    font-weight: bold;
+                                 }
+                                   #sec-4  .steps{
+                                    display: flex;
+                                    justify-content: center;
+                                    align-items: center;
+                                    gap: 15px;
+                                    flex-wrap: wrap;
+                                   }
+                                     #sec-4   .steps .step{
+                                        display: flex;
+                                        flex-direction: column;
+                                        align-items: center;
+                                        max-width: 150px;
+                                     }
+                                      #sec-4   .steps .step .number{
+                                        border: 3px solid rgb(98, 98, 98);
+                                        border-radius: 5px;
+                                        padding: 5px 10px;
+                                        margin-bottom: 15px;
+                                        box-shadow: 2px 2px 3px rgb(78, 77, 77);
+                                      }
+                                      .arrow{
+                                        font-size: 20px;
+                                        margin: 0 10px;
+                                      }
+                                      /* section5 */
+                                      #sec-5 h2{
+                                        font-size: 2.5rem;
+                                        margin-bottom: 40px;
+                                        text-align: center;
+                                        text-transform: capitalize;
+                                      }
+                                      #sec-5 .row{
+                                        display: flex;
+                                        justify-content: center;
+                                        gap: 25px;
+                                        flex-wrap: wrap;
+
+                                      }
+                                      .card{
+                                        background-color: #fff;
+                                        border: 1px solid #ccc;
+                                        padding: 25px 25px;
+                                        border-radius: 12px;
+                                        width: 260px;
+                                        box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+                                        height:20rem;
+                                      }
+                                      .highlighted{
+                                        
+                                         background:linear-gradient( #efeef2,#fff ,#94dbf5);
+                                         border: 2px solid #aaa; 
+                                          padding: 25px 25px;
+                                        border-radius: 12px;
+                                        width: 260px;
+                                        box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+                                      }
+                                      .highlighted h3{
+                                            margin-top: 0;
+                                        font-size: 1.4rem;
+                                      }
+                                      
+                                       .card h3{
+                                        margin-top: 0;
+                                        font-size: 1.4rem;
+                                       }
+                                       .price{
+                                        font-size: 2rem;
+                                        font-weight: bold;
+                                        margin: 10px 0;
+                                       }
+                                       .price span{
+                                        font-size: 1rem;
+                                             color: rgb(76, 76, 75);
+
+                                       }
+                                         .card ul{
+                                            padding: auto;
+                                            text-align: left;
+                                            margin: 20px 0;
+                                         }
+                                           .card ul li{
+                                            margin-bottom: 10px;
+                                           }
+                                           .highlighted ul{
+                                            padding: auto;
+                                            text-align: left;
+                                            margin: 20px 0;
+                                             }
+                                             .highlighted ul li {
+                                        margin-bottom:10px; 
+                                             }
+                                             button{
+                                                background-color: #fff8f3;
+                                                border: 1px solid #000;
+                                                padding: 10px 20px;
+                                                font-weight: bold;
+                                                cursor: pointer;
+                                                border-radius: 8px;
+                                                transition: background-color 0.33;
+                                                width: 100%;
+                                             }
+                                             button:hover{
+                                                background-color:rgb(97, 95, 95);
+                                             }
+                                             /* section 6 */
+                                                #sec-6{
+                                                    text-align: center;
+                                                    
+                                                }
+                                                 #sec-6 p{
+                                                    font-size: 25px;
+                                                    font-weight: bold;
+                                                    margin-bottom: 20px;
+                                                    text-align: justify;
+
+                                                 }
+                                                  #sec-6 h5{
+                                                    font-size: 20px;
+                                                    font-style: italic;
+                                                  }
+                                                  #sec-6 h5 span:hover{
+                                                        color: #000;
+                                                  }
+                                                  /* footer */
+                                                       #foot{
+                                                        background-color:#080228 ;
+                                                        width: 100%;
+                                                        height: 40vh;
+                                                       }
+                                                       #foot .foot-1 {
+                                                              text-align: center;
+                                                       }
+                                                         #foot .foot-1 p{
+                                                            color: #fff;
+                                                            margin: 50px;
+                                                            margin-top: 50px;
+                                                            font-size: 60px;
+
+                                                         }
+                                                           #foot .foot-1 a{
+                                                            border: 2px solid #fff;
+                                                            color: #fff;
+                                                            padding: 15px;
+                                                           }
+                                                            #foot .foot-1 a i{
+                                                                padding: 2px;
+                                                                color: #fff;
+                                                            }
+                                                               #foot  .foot-2{
+                                                                display: flex;
+                                                                justify-content: space-between;
+                                                                color: #fff;
+                                                                border-top: 2px solid gray;
+                                                                margin: 20px;
+                                                                
+
+                                                            }
+                                                              #foot  .foot-2 a{
+                                                                color: #fff;
+                                                              }
+                                                              </style>
+
+
+
+
+
+
+    
+</head>
+<body>
+<body>
+    <!-- header start -->
+     <header id="head">
+        <div class="container">
+            <a href="#"> Tach book <span>club</span></a>
+        </div>
+
+     </header>
+    <!-- header end -->
+     <!-- main start -->
+      <main id="hero-main">
+                <!-- section1 -->
+                 <section id="hero">
+                    <div class="container">
+                        <div class="row">
+                            <div class="text">
+                                 <h1> <span>Join</span> the   <br>  ultimeta teach  <br> book club</h1>
+                                 <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita id corrupti quisquam, illum explicabo esse illo! Itaque, amet! Quidem commodi fugit voluptatibus labore ratione sint!</p>
+                                 <a href="#">REVIEW MEMERSHIP OPTIONS <i class="fa-solid fa-down-long"></i></a>
+
+                            </div>
+                 
+                                <img src="images/section1.jpg" alt=" book">
+ 
+                        </div>
+                    </div>
+
+                  </section>
+                   <!-- section1end -->
+
+                    <!-- section2 -->
+                     <section id="sec-2">
+                        <div class="container">
+                            <div class="row">
+                                <img src="images/section2.jpg" alt="book">
+                                <div class="list">
+                                    <h2>Read <span> Together</span>, <br> <span>grow </span> Together</h2>
+                                    <ul>
+                                        <li><i class="fa-regular fa-square-check"></i>monthly curated tech reads selected by industry experts  </li>
+                                        <li> <i class="fa-regular fa-square-check"></i>Virtual and in-person meetups for deep-dive discussions </li>
+                                        <li> <i class="fa-regular fa-square-check"></i>Early access to new tech book releases </li>
+                                        <li> <i class="fa-regular fa-square-check"></i>Author Q&amp;A sessions with tech thought leaders </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+   
+                     </section>
+                     <!-- section2end -->
+
+                     <!-- section3 -->
+                      <section id="sec-3">
+                        <div class="container">
+                            <div class="row">
+                                <div class="text">
+                                    <h2>not your average <br>book  <span>club</span> </h2>
+                                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto itaque harum non, omnis amet soluta nisi architecto quaerat possimus maiores? Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, amet.</p>
+                                </div>
+                                <img src="images/section3.jpg" alt="book">
+                            </div>
+                        </div>
+  
+                       </section>
+                     <!-- section3end -->
+
+                      <!-- section4 -->
+                        <section id="sec-4">
+                            <div class="container">
+                                <h2>your tech reading <span>journey</span></h2>
+                                   <div class="steps">
+                                                 <div class="step">
+                                                    <div class="number">1</div>
+                                                     <p>choose your membership tier</p>
+                                                     </div>
+                                                   <span class="arrow"> <i class="fa-solid fa-arrow-right"></i></span>
+                                                     <div class="step">
+                                                      <div class="number">2</div>
+                                                         <p>Get your monthly book selection</p>
+                                                           </div>
+                                                        <span class="arrow"> <i class="fa-solid fa-arrow-right"></i></span>
+                                                        <div class="step">
+                                                      <div class="number">3</div>
+                                                         <p>jone our discussions forums </p>
+                                                           </div>
+                                                              <span class="arrow"> <i class="fa-solid fa-arrow-right"></i></span>
+                                                                   <div class="step">
+                                                      <div class="number">4</div>
+                                                         <p>Attend exclusive meetups</p>
+                                                           </div>
+                                   </div>
+
+                            </div>
+   
+                        </section>
+                       <!-- section4 end-->
+
+                     <!-- section5 -->
+                        <section id="sec-5">
+                            <div class="container">
+                                <h2>membership options </h2>
+                                <div class="row">
+                                    <div class="card">
+                                        <h3>starter</h3>
+                                        <p class="price"> $19 <span>/month</span></p>
+                                        <ul>
+                                            <li> <i class="fa-regular fa-square-check"></i>
+                                                     1book/month</li>
+                                            <li> <i class="fa-regular fa-square-check"></i>
+                                                 online forums</li>
+                                        </ul>
+                                        <button>SUBSCRIBE NOW </button>
+                                    </div>  
+
+                                     <div class="highlighted ">
+                                        <h3>pro</h3>
+                                        <p class="price"> $29 <span>/month</span></p>
+                                        <ul>
+                                            <li> <i class="fa-regular fa-square-check"></i>
+                                                     2book/month</li>
+                                            <li> <i class="fa-regular fa-square-check"></i>
+                                                 virtual forums</li>
+                                        </ul>
+                                        <button>SUBSCRIBE NOW </button>
+                                    </div>
+
+                                     <div class="card">
+                                        <h3>Enterprise</h3>
+                                        <p class="price">Custom</p>
+                                        <ul>
+                                            <li> <i class="fa-regular fa-square-check"></i>
+                                                     team access</li>
+                                            <li> <i class="fa-regular fa-square-check"></i>
+                                                 private</li>
+                                        </ul>
+                                        <button>TALK TO US</button>
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+                       </section>
+                      <!-- section5 end-->
+
+                      <!-- section6 -->
+                       <section id="sec-6">
+                        <div class="container">
+
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid recusandae corrupti tempora non distinctio, accusamus laborum blanditiis dignissimos. Ipsam nobis maxime soluta vero magni nesciunt repellat nulla. Repudiandae, ab temporibus? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum nam corporis ducimus dolor doloribus, pariatur voluptates obcaecati tenetur voluptas natus?</p>
+                            <h5> front end  |<span>ammar ramadan</span></h5>
+                        </div>
+
+                      </section>
+                      <!-- section6 end -->
+
+             </main>
+                  <!-- main end -->
+      <!-- footer start -->
+       <footer id="foot">
+            <div class="container">
+                <div class="foot-1">
+                    <p>Ready to debug your <br> reading list ???</p>
+                    <a href="#">REVIEW MEMBERSHIP OPTIONS  <i class="fa-solid fa-up-long"></i></a>
+                </div>
+
+
+                <div class="foot-2">
+                     <p>© 2025/7/6  |ammar ramadan</p>
+                     <div>
+                              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                     </div>
+
+               
+                </div>
+            </div>
+            
+               
+       
+
+       </footer>
+      <!-- footer end -->
+
+    
+
+</body>
+    
+</body>
+</html>
